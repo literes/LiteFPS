@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+x64/
+Debug/
+Release/
+LiteFPS/x64/
+*.obj
+*.pdb
+*.ilk
+*.res
+*.tlog
+*.log
+*.recipe
+
+# OS
+Thumbs.db
+desktop.ini
